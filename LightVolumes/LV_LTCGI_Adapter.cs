@@ -49,6 +49,8 @@ namespace pi.LTCGI.LVAdapter
             {
                 Debug.Log($" - {id}: {LightVolumeManager.LightVolumeInstances[id].name}", LightVolumeManager.LightVolumeInstances[id]);
             }
+
+            this.enabled = LTCGIEnabledLightVolumeIDs.Length > 0;
         }
 
         private void Init()
